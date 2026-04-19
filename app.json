@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Broca AI Notes",
+    "slug": "broca-ai-notes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "brocanotes",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#14796f"
+      }
+    }
+  }
+}

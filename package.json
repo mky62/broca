@@ -1,0 +1,20 @@
+{
+  "name": "broca-ai-notes",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios"
+  },
+  "dependencies": {
+    "expo": "~55.0.0",
+    "react": "19.2.0",
+    "react-native": "0.83.4"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
